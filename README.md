@@ -37,7 +37,13 @@ It uses its own domain and statistic ids, so it can run alongside either of the 
 
 ## Installation
 
-Through HACS: add this repository as a custom repository (category *Integration*), install, restart Home Assistant.
+Home Assistant 2026.11 or newer has the Marketplace built in. Open it with the button below, or go to
+*Settings → Marketplace → Add from link* and paste `https://github.com/davidar/globird-stats`, then install and
+restart Home Assistant.
+
+[![Open this repository in the Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=davidar&repository=globird-stats&category=integration)
+
+On older versions, add this repository to HACS as a custom repository (category *Integration*), install, restart.
 By hand: copy `custom_components/globird_stats` into your `config/custom_components/` and restart.
 
 Then *Settings → Devices & services → Add integration → GloBird Energy* and sign in with your portal email and
